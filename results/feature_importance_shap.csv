@@ -1,0 +1,287 @@
+feature,mean_abs_shap
+num__year,3724.5986146266064
+num__odometer,1945.0967923644725
+num__long,1483.045879590293
+num__lat,1415.0062940611165
+cat__region_new york city,861.2807982308334
+cat__transmission_automatic,545.9735725384901
+cat__paint_color_grey,447.1444726948219
+cat__region_fairbanks,300.54146003841964
+cat__region_wilmington,298.50963081772136
+cat__model_taurus sho sedan 4d,231.57531109807437
+cat__state_pa,219.55054801276646
+cat__region_olympic peninsula,217.53894604490856
+cat__manufacturer_chevrolet,209.63926221376042
+cat__manufacturer_ford,173.41831859033223
+num__id,170.3996634632232
+cat__type_sedan,162.39634588015514
+cat__model_murano,145.8312163058622
+cat__state_ny,131.65786560063412
+cat__region_flagstaff / sedona,104.08081993895112
+cat__manufacturer_subaru,96.42613610901311
+cat__size_mid-size,83.50992869586295
+cat__condition_good,80.40756357487702
+cat__transmission_other,74.48063249626212
+cat__region_heartland florida,56.23960255717615
+cat__type_pickup,54.44909273112563
+cat__type_coupe,53.32849707375003
+cat__cylinders_8 cylinders,47.05187410385238
+cat__drive_4wd,43.1549709393634
+cat__paint_color_black,42.270772735536966
+cat__model_civic,41.29955016103977
+cat__manufacturer_toyota,38.16721532769513
+cat__region_reading,34.808373249407666
+cat__paint_color_blue,32.47274488336609
+cat__manufacturer_honda,31.54355831298512
+cat__fuel_other,27.17344273307081
+cat__condition_excellent,23.378474464255508
+cat__region_albany,20.091090515251103
+cat__model_brz limited coupe 2d,19.35516484519342
+cat__size_full-size,18.44714456514773
+cat__cylinders_6 cylinders,6.706997358995895
+cat__model_tacoma,4.00676571071308
+cat__paint_color_white,2.80098601088539
+cat__state_mi,0.0
+cat__state_mn,0.0
+cat__state_wi,0.0
+cat__region_elmira-corning,0.0
+cat__region_erie,0.0
+cat__region_fort collins / north CO,0.0
+cat__region_grand forks,0.0
+cat__region_green bay,0.0
+cat__region_hartford,0.0
+cat__region_houston,0.0
+cat__region_hudson valley,0.0
+cat__region_imperial county,0.0
+cat__region_indianapolis,0.0
+cat__region_joplin,0.0
+cat__region_kalispell,0.0
+cat__region_las vegas,0.0
+cat__region_long island,0.0
+cat__region_maine,0.0
+cat__region_mankato,0.0
+cat__region_merced,0.0
+cat__region_milwaukee,0.0
+cat__region_minneapolis / st paul,0.0
+cat__region_new orleans,0.0
+cat__region_norfolk / hampton roads,0.0
+cat__region_north jersey,0.0
+cat__region_northwest KS,0.0
+cat__region_omaha / council bluffs,0.0
+cat__region_orlando,0.0
+cat__region_panama city,0.0
+cat__region_port huron,0.0
+cat__region_portland,0.0
+cat__region_pullman / moscow,0.0
+cat__region_rhode island,0.0
+cat__region_sacramento,0.0
+cat__region_sarasota-bradenton,0.0
+cat__region_space coast,0.0
+cat__region_spokane / coeur d'alene,0.0
+cat__region_springfield,0.0
+cat__region_st cloud,0.0
+"cat__region_st louis, MO",0.0
+cat__region_syracuse,0.0
+cat__region_tampa bay area,0.0
+cat__region_treasure coast,0.0
+cat__region_vermont,0.0
+cat__region_waterloo / cedar falls,0.0
+cat__region_wausau,0.0
+cat__region_wenatchee,0.0
+cat__region_yakima,0.0
+cat__manufacturer_alfa-romeo,0.0
+cat__manufacturer_audi,0.0
+cat__manufacturer_bmw,0.0
+cat__manufacturer_buick,0.0
+cat__manufacturer_cadillac,0.0
+cat__manufacturer_chrysler,0.0
+cat__manufacturer_dodge,0.0
+cat__manufacturer_gmc,0.0
+cat__manufacturer_hyundai,0.0
+cat__manufacturer_jeep,0.0
+cat__manufacturer_kia,0.0
+cat__manufacturer_lexus,0.0
+cat__manufacturer_lincoln,0.0
+cat__manufacturer_mazda,0.0
+cat__manufacturer_nissan,0.0
+cat__manufacturer_ram,0.0
+cat__manufacturer_rover,0.0
+cat__manufacturer_unknown,0.0
+cat__manufacturer_volkswagen,0.0
+cat__model_1 series 135i convertible 2d,0.0
+cat__model_1500,0.0
+cat__model_1500 classic slt,0.0
+cat__model_1500 crew cab big horn,0.0
+cat__model_2014 Mazda6,0.0
+cat__model_2500,0.0
+cat__model_2500 slt,0.0
+cat__model_300 limited,0.0
+cat__model_3500,0.0
+cat__model_4runner sr5 4x4,0.0
+cat__model_7 series,0.0
+cat__model_HUMMER H2,0.0
+cat__model_Kenworth,0.0
+cat__model_a4 premium plus sedan 4d,0.0
+cat__model_a6 quattro premium plus awd,0.0
+cat__model_accord,0.0
+cat__model_camry,0.0
+cat__model_challenger r/t,0.0
+cat__model_cherokee,0.0
+cat__model_corolla s plus,0.0
+cat__model_corvette coupe 2d,0.0
+cat__model_cruze ls,0.0
+cat__model_discovery hse luxury,0.0
+cat__model_durango,0.0
+cat__model_econoline,0.0
+cat__model_encore,0.0
+cat__model_envision preferred sport,0.0
+cat__model_eos lux convertible,0.0
+cat__model_equinox,0.0
+cat__model_escape,0.0
+cat__model_escape titanium,0.0
+cat__model_expedition el,0.0
+cat__model_f-150 raptor,0.0
+cat__region_fredericksburg,0.0
+cat__model_f-350 super duty crew cab xlt 6.7 liter,0.0
+cat__model_f450 10' contactor utility,0.0
+cat__model_focus,0.0
+cat__model_fusion,0.0
+cat__model_fusion se,0.0
+cat__model_gladiator sport pickup 4d 5,0.0
+cat__model_golf gti,0.0
+cat__model_grand cherokee,0.0
+cat__model_gs,0.0
+cat__model_hummer h2,0.0
+cat__model_impreza wrx premium hatch,0.0
+cat__model_legacy,0.0
+cat__model_liberty sport 4x4,0.0
+cat__model_lr2,0.0
+cat__model_malibu,0.0
+cat__model_mazda3,0.0
+cat__model_mazda6,0.0
+cat__model_mkz sedan 4d,0.0
+cat__region_SF bay area,0.0
+cat__model_mustang,0.0
+cat__model_mustang gt premium,0.0
+cat__model_outback 2.5i premium,0.0
+cat__model_patriot,0.0
+cat__model_pickup 2500,0.0
+cat__model_q3 premium plus sport,0.0
+cat__model_rogue awd,0.0
+cat__model_rogue sl awd,0.0
+cat__model_rogue sv,0.0
+cat__model_romeo stelvio sport utility,0.0
+cat__model_s5 premium plus coupe 2d,0.0
+cat__model_sierra 1500,0.0
+cat__model_sierra 1500 crew cab slt,0.0
+cat__model_sierra 1500 extended cab slt,0.0
+cat__model_sierra 2500hd slt,0.0
+cat__model_silverado,0.0
+cat__model_silverado 1500,0.0
+cat__model_silverado 1500 ld,0.0
+cat__model_silverado 3500 hd crew cab & chassis,0.0
+cat__model_smart fortwo Passion Hatchback,0.0
+cat__model_sonata,0.0
+cat__model_sonic,0.0
+cat__model_soul,0.0
+cat__model_srx luxury collection,0.0
+cat__model_suzuki aerio,0.0
+cat__region_akron / canton,0.0
+cat__model_tahoe,0.0
+cat__model_taurus ses,0.0
+cat__region_ann arbor,0.0
+cat__model_topkick,0.0
+cat__model_town country touring l,0.0
+cat__model_transit connect van,0.0
+cat__model_tundra,0.0
+cat__model_unknown,0.0
+cat__model_wrangler unlimited all new,0.0
+cat__model_x5,0.0
+cat__model_x6 sdrive35i sport utility,0.0
+cat__model_yukon denali awd,0.0
+cat__region_appleton-oshkosh-FDL,0.0
+cat__condition_fair,0.0
+cat__region_atlanta,0.0
+cat__condition_like new,0.0
+cat__condition_unknown,0.0
+cat__cylinders_4 cylinders,0.0
+cat__region_austin,0.0
+cat__region_bakersfield,0.0
+cat__cylinders_unknown,0.0
+cat__fuel_diesel,0.0
+cat__fuel_gas,0.0
+cat__region_bend,0.0
+cat__title_status_clean,0.0
+cat__title_status_lien,0.0
+cat__title_status_missing,0.0
+cat__state_co,0.0
+cat__title_status_salvage,0.0
+cat__title_status_unknown,0.0
+cat__region_east idaho,0.0
+cat__transmission_manual,0.0
+cat__state_mt,0.0
+cat__transmission_unknown,0.0
+cat__state_mo,0.0
+cat__drive_fwd,0.0
+cat__drive_rwd,0.0
+cat__drive_unknown,0.0
+cat__size_compact,0.0
+cat__state_ct,0.0
+cat__state_fl,0.0
+cat__size_sub-compact,0.0
+cat__size_unknown,0.0
+cat__type_SUV,0.0
+cat__type_convertible,0.0
+cat__state_ga,0.0
+cat__type_hatchback,0.0
+cat__type_other,0.0
+cat__state_ia,0.0
+cat__state_id,0.0
+cat__type_truck,0.0
+cat__type_unknown,0.0
+cat__type_wagon,0.0
+cat__state_il,0.0
+cat__state_in,0.0
+cat__paint_color_brown,0.0
+cat__paint_color_custom,0.0
+cat__paint_color_green,0.0
+cat__state_ks,0.0
+cat__paint_color_red,0.0
+cat__paint_color_silver,0.0
+cat__paint_color_unknown,0.0
+cat__model_f-250 super duty xlt 4x4,0.0
+cat__state_ak,0.0
+cat__state_az,0.0
+cat__state_ca,0.0
+cat__region_binghamton,0.0
+cat__state_nc,0.0
+cat__state_nd,0.0
+cat__state_nj,0.0
+cat__state_nv,0.0
+cat__state_ky,0.0
+cat__state_oh,0.0
+cat__state_or,0.0
+cat__state_la,0.0
+cat__state_ri,0.0
+cat__state_sc,0.0
+cat__state_tx,0.0
+cat__state_va,0.0
+cat__state_vt,0.0
+cat__state_wa,0.0
+cat__state_ma,0.0
+cat__state_me,0.0
+cat__region_boise,0.0
+cat__region_bowling green,0.0
+cat__region_buffalo,0.0
+cat__region_cape cod / islands,0.0
+cat__region_catskills,0.0
+cat__region_chautauqua,0.0
+cat__region_chicago,0.0
+cat__region_cleveland,0.0
+cat__region_columbia,0.0
+cat__region_corvallis/albany,0.0
+cat__region_dallas / fort worth,0.0
+cat__region_denver,0.0
+cat__region_des moines,0.0
+cat__region_detroit metro,0.0
+cat__title_status_rebuilt,0.0
